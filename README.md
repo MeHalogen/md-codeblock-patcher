@@ -1,5 +1,7 @@
 # md-codeblock-patcher
 
+![Terminal Demo](./demo.gif)
+
 > **LLM Code Block Applier:** A zero-dependency utility that extracts fenced code blocks from markdown responses and applies them directly to the workspace as full overwrites or git-like SEARCH/REPLACE diff patches.
 
 ---
