@@ -1,0 +1,40 @@
+{
+  "name": "md-codeblock-patcher",
+  "version": "1.0.0",
+  "description": "Zero-dependency markdown parser to extract code blocks and apply them as direct file overwrites or SEARCH/REPLACE diff patches.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "md-codeblock-patcher": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "markdown",
+    "patch",
+    "diff",
+    "extractor",
+    "search-replace",
+    "vibe-coding"
+  ],
+  "author": "Antigravity Factory Manager",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}
